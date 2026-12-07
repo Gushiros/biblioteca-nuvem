@@ -86,5 +86,3 @@ tema sem alterar o restante do CSS.
 > ao requisito da atividade e mantém o repositório enxuto.
 
 ---
-
-## 📁 Estrutura do repositório
